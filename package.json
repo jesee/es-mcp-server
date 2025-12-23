@@ -1,0 +1,32 @@
+{
+  "name": "es-mcp-server",
+  "version": "1.0.2",
+  "description": "Elasticsearch MCP Server for Claude Code",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "es-mcp-server": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "mcp",
+    "elasticsearch",
+    "claude-code"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "@elastic/elasticsearch": "^8.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "files": [
+    "index.js",
+    "bin/"
+  ]
+}
